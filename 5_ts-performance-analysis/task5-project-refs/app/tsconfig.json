@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+        "outDir": "../dist/app",
+        "rootDir": "./"
+    },
+    "references": [
+        {
+            "path": "../core-lib"
+        }
+    ],
+    "include": [
+        "index.ts"
+    ]
+}
